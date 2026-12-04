@@ -9,11 +9,11 @@ toc: true
 citation_key: styleshowcase
 ---
 
-Good explanations make structure visible. This unpublished demonstration explores how Haoyan's Blog treats an opening argument, evidence, technical notation, and references without pretending to be a real essay.
+Good explanations make structure visible. This unpublished demonstration explores how Haoyan’logue treats an opening argument, evidence, technical notation, and references without pretending to be a real essay.
 
 <!--more-->
 
-<p class="update-note"><strong>Demonstration:</strong> This draft exists only to evaluate the visual and editorial system of Haoyan's Blog. It is not intended for publication.</p>
+<p class="update-note"><strong>Demonstration:</strong> This draft exists only to evaluate the visual and editorial system of Haoyan’logue. It is not intended for publication.</p>
 
 ## Begin with a useful question
 
