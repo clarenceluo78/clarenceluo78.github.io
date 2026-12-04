@@ -67,7 +67,7 @@
     <section class="header">
       <div class="row">
         <div class="three columns">
-          <a href="{{ site.baseurl }}/"><img class="u-max-full-width" src='{{ site.baseurl }}{{ site.data.main_info.profile_pic }}'></a>
+          <a href="{{ site.baseurl }}/"><img class="u-max-full-width" src='{{ site.baseurl }}/{{ site.data.main_info.profile_pic }}'></a>
         </div>
         <div class="nine columns main-description">
             <h1>{{ site.data.main_info.name }}</h1>
@@ -103,6 +103,9 @@
           <li class="navbar-item"><a class="navbar-link" href={{ "/index.html#research" | prepend: site.baseurl }}>Research</a></li>
           <li class="navbar-item"><a class="navbar-link" href={{ "/blog/" | prepend: site.baseurl }}>Blog</a></li>
           <li class="navbar-item"><a class="navbar-link" href={{ "/index.html#misc" | prepend: site.baseurl }}>Misc</a></li>
+          {% if site.coffee_chat.cal_link and site.coffee_chat.cal_link != "" %}
+          <li class="navbar-item"><a class="navbar-link" href={{ "/coffee-chat/" | prepend: site.baseurl }}>Coffee Chat</a></li>
+          {% endif %}
           <!---
           <li class="navbar-item"><a class="navbar-link" href={{ "/index.html#people" | prepend: site.baseurl }}>People</a></li>
           --->

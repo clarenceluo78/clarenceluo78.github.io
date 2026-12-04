@@ -1,0 +1,59 @@
+---
+layout: default
+title: Coffee Chat
+permalink: /coffee-chat/
+---
+{% assign cal_link = site.coffee_chat.cal_link %}
+<div class="docs-section" id="coffee-chat">
+  <h4>Coffee Chat</h4>
+  <p>
+    I'm happy to chat about research, PhD life, or anything else you have in mind.
+    Pick a time that works for you below. The calendar shows slots in your local time zone,
+    and you'll get a calendar invite with a video link once you book.
+  </p>
+
+  {% if cal_link and cal_link != "" %}
+    <div id="cal-inline" class="cal-inline">
+      <p class="cal-loading">Loading the calendar…</p>
+    </div>
+    <p class="cal-fallback">
+      Trouble loading the calendar? <a href="https://cal.com/{{ cal_link }}" target="_blank" rel="noopener">Book directly on cal.com</a>.
+    </p>
+
+    <!-- Cal.com inline embed -->
+    <script type="text/javascript">
+      (function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if (typeof namespace === "string") { cal.ns[namespace] = cal.ns[namespace] || api; p(cal.ns[namespace], ar); p(cal, ["initNamespace", namespace]); } else p(cal, ar); return; } p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
+      Cal("init", "coffee-chat", { origin: "https://app.cal.com" });
+      Cal.ns["coffee-chat"]("inline", {
+        elementOrSelector: "#cal-inline",
+        calLink: "{{ cal_link }}",
+        config: { layout: "month_view" }
+      });
+      Cal.ns["coffee-chat"]("ui", { hideEventTypeDetails: false, layout: "month_view" });
+      Cal.ns["coffee-chat"]("on", {
+        action: "linkReady",
+        callback: function () {
+          var loading = document.querySelector("#cal-inline .cal-loading");
+          if (loading) loading.remove();
+        }
+      });
+    </script>
+  {% else %}
+    <p>
+      Online booking isn't set up yet. In the meantime, feel free to email me at {{ site.data.main_info.email }}.
+    </p>
+  {% endif %}
+</div>
+
+<style>
+  .cal-inline {
+    width: 100%;
+    min-height: 600px;
+    overflow: auto;
+  }
+  .cal-loading,
+  .cal-fallback {
+    color: #777;
+    font-size: 0.9em;
+  }
+</style>

@@ -9,6 +9,12 @@ lang: "en"
 permalink: /blog/:title/
 excerpt_separator: "<!--more-->"
 
+# Coffee chat booking page (/coffee-chat/), powered by Cal.com.
+# Set cal_link to the part of your booking URL after "cal.com/",
+# e.g. "your-username/coffee-chat". While it is empty, the nav link stays hidden.
+coffee_chat:
+  cal_link: "ryan-luo-hpfavn/30min"
+
 blog:
   title: "Haoyan’logue"
   intro: "A personal blog about ideas, patterns, and questions I find worth exploring."
