@@ -1,7 +1,9 @@
 papers:
   - title: "Persistent Sparse Autoencoders: Learning Feature-Specific Timescales in Language Model Representations"
     authors: "<b>Haoyan Luo</b>, Mateo Espinosa Zarlenga, Mateja Jamnik"
-    venue: "NeurIPS 2026 InterpScience "
+    venue: 
+    # - "NeurIPS 2026 InterpScience "
+    - "ICLR 2027"
     paper_pdf: "https://arxiv.org/abs/2607.17117"
     code: "https://github.com/clarenceluo78/persistent-sparse-autoencoders"
     selected: y
@@ -11,7 +13,7 @@ papers:
     paper_pdf: https://arxiv.org/abs/2605.06342
     code: "https://github.com/clarenceluo78/skop"
     venue:
-      - "ICML 2026 Mechanistic Interpretability"
+      # - "ICML 2026 Mechanistic Interpretability"
       - "NeurIPS 2026 (Spotlight)"
     selected: y
 
